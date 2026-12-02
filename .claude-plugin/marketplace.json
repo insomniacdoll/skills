@@ -1,0 +1,14 @@
+{
+  "name": "hiyoru-skills",
+  "description": "Install Agent Skills from the Hiyoru Skills repository.",
+  "owner": {
+    "name": "hiyoru"
+  },
+  "plugins": [
+    {
+      "name": "hiyoru-skills",
+      "description": "Hiyoru's personal collection of Agent Skills.",
+      "source": "./"
+    }
+  ]
+}
