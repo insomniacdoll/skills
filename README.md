@@ -26,7 +26,7 @@ uv run scripts/skills.py check
 
 | Skill | 说明 |
 | --- | --- |
-| [chinese-work-docs](skills/chinese-work-docs/SKILL.md) | 用于起草、整理和润色中文工作文档，如会议纪要、工作汇报、项目方案、评审材料和复盘。可参考作者样稿延续文风，并根据手改稿更新中文工作文档的写作规则。 |
+| [chinese-work-docs](skills/chinese-work-docs/SKILL.md) | 用于起草、整理和润色中文工作文档，包括产品技术文档、操作指南、会议纪要、工作汇报、项目方案、评审材料和复盘。也用于根据作者样稿提炼或更新文风规则。 |
 | [maintain-skills](skills/maintain-skills/SKILL.md) | Use when creating, updating, renaming, or removing a Skill in the Hiyoru Skills repository, or when its README catalog is out of date. |
 
 <!-- skills:end -->
